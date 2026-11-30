@@ -1,0 +1,24 @@
+body {
+    background-color: blue;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 100px;
+    transition: background-color 0.5s;
+  }
+  
+  button {
+    font-size: 18px;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  body.lunch {
+    background-color: red;
+    color: yellow;
+    font-family: Arial, sans-serif;
+  }
+  
+  body.lunch h1 {
+    font-size: 60px;
+  }
