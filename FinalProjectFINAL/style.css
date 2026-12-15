@@ -1,0 +1,43 @@
+body {
+    background-color: navy;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  img {
+    width: 90%;
+    max-width: 500px;
+  }
+  
+  h1 {
+    font-family: Impact, sans-serif;
+    color: orange;
+  }
+  
+  a {
+    color: orange;
+    font-size: 24px;
+  }
+  .scoreboard {
+    background-color: black;
+    color: red;
+    font-family: Impact, sans-serif;
+    font-size: 24px;
+    border: 3px solid white;
+    padding: 10px;
+    margin: 15px 0;
+  }
+  
+  .scoreboard span {
+    margin: 0 10px;
+  }
+  .box {
+    display: inline-block;
+    border: 3px solid orange;
+    padding: 15px;
+    margin: 5px;
+    font-size: 20px;
+    text-decoration: none;
+  }
